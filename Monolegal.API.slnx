@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Monolegal.API/Monolegal.API.csproj" />
+  <Project Path="Monolegal.Application/Monolegal.Application.csproj" />
+  <Project Path="Monolegal.Domain/Monolegal.Domain.csproj" />
+  <Project Path="Monolegal.Infrastructure/Monolegal.Infrastructure.csproj" />
+  <Project Path="Monolegal.Tests/Monolegal.Tests.csproj" />
+</Solution>
